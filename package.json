@@ -1,0 +1,10 @@
+{
+  "name": "pages-swc-native-cache-repro",
+  "private": true,
+  "scripts": {
+    "build": "sh ./diagnose.sh && node build.js"
+  },
+  "dependencies": {
+    "@swc/core": "1.16.22"
+  }
+}
